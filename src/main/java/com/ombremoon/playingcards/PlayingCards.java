@@ -1,9 +1,12 @@
 package com.ombremoon.playingcards;
 
 import com.mojang.logging.LogUtils;
+import com.ombremoon.playingcards.init.ModBlockEntityTypes;
 import com.ombremoon.playingcards.init.ModDataComponents;
 import com.ombremoon.playingcards.init.ModEntityDataSerializers;
+import com.ombremoon.playingcards.init.ModEntityTypes;
 import com.ombremoon.playingcards.init.ModItems;
+import com.ombremoon.playingcards.init.ModRecipes;
 import net.fabricmc.api.ModInitializer;
 import org.slf4j.Logger;
 
@@ -18,9 +21,12 @@ public class PlayingCards implements ModInitializer {
         // Order is load-bearing, mirroring upstream CommonClass.init:
         // components → entity-data serializers → entities → items → BE types → recipes.
         // Serializers must register before any entity class loads (their static
-        // defineId fields reference them).
+        // defineId fields reference them); BE types after items (they reference the block).
         ModDataComponents.init();
         ModEntityDataSerializers.init();
+        ModEntityTypes.init();
         ModItems.init();
+        ModBlockEntityTypes.init();
+        ModRecipes.init();
     }
 }
