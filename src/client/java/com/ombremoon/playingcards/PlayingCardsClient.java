@@ -1,7 +1,10 @@
 package com.ombremoon.playingcards;
 
 import com.ombremoon.playingcards.client.CardValueProperty;
+import com.ombremoon.playingcards.client.InvisibleEntityRenderer;
+import com.ombremoon.playingcards.init.ModEntityTypes;
 import net.fabricmc.api.ClientModInitializer;
+import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.client.renderer.item.properties.numeric.RangeSelectItemModelProperties;
 import net.minecraft.resources.Identifier;
 
@@ -13,5 +16,14 @@ public class PlayingCardsClient implements ClientModInitializer {
         RangeSelectItemModelProperties.ID_MAPPER.put(
                 Identifier.fromNamespaceAndPath(PlayingCards.MODID, "value"),
                 CardValueProperty.MAP_CODEC);
+
+        // All 5 entity types need a non-null renderer or EntityRenderDispatcher.shouldRender
+        // NPEs when they enter view (R4 verdict, api-changes phase-2). Minimal no-op
+        // renderers for now; SEAT is terminal, the other 4 get real renderers in Phase 4.
+        EntityRendererRegistry.register(ModEntityTypes.CARD, InvisibleEntityRenderer::new);
+        EntityRendererRegistry.register(ModEntityTypes.CARD_DECK, InvisibleEntityRenderer::new);
+        EntityRendererRegistry.register(ModEntityTypes.POKER_CHIP, InvisibleEntityRenderer::new);
+        EntityRendererRegistry.register(ModEntityTypes.DICE, InvisibleEntityRenderer::new);
+        EntityRendererRegistry.register(ModEntityTypes.SEAT, InvisibleEntityRenderer::new);
     }
 }
