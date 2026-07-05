@@ -29,8 +29,7 @@ loom {
         }
     }
 
-    // Uncomment if/when you add an access widener:
-    // accessWidenerPath = file("src/main/resources/playingcards.accesswidener")
+    accessWidenerPath = file("src/main/resources/playingcards.accesswidener")
 }
 
 dependencies {

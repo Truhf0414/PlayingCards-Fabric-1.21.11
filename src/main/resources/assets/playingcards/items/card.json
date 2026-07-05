@@ -1,6 +1,21 @@
 {
   "model": {
-    "type": "minecraft:model",
-    "model": "playingcards:item/card_ace_spades"
+    "type": "minecraft:range_dispatch",
+    "property": "playingcards:value",
+    "entries": [
+      {
+        "threshold": 0,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_ace_spades" }
+      },
+      {
+        "threshold": 17,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_5_clubs" }
+      },
+      {
+        "threshold": 51,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_king_hearts" }
+      }
+    ],
+    "fallback": { "type": "minecraft:model", "model": "playingcards:item/card_ace_spades" }
   }
 }

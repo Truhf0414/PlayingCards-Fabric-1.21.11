@@ -1,0 +1,7 @@
+accessWidener v2 named
+
+# RangeSelectItemModelProperties.ID_MAPPER is private static final; vanilla only
+# populates it in bootstrap(). Widening to accessible lets the client entrypoint
+# register playingcards:value (and later skin) properties via the public put().
+# Field descriptor verified via javap against the named 1.21.11 client jar.
+accessible field net/minecraft/client/renderer/item/properties/numeric/RangeSelectItemModelProperties ID_MAPPER Lnet/minecraft/util/ExtraCodecs$LateBoundIdMapper;

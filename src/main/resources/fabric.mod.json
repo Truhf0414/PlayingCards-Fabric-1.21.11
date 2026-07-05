@@ -6,6 +6,7 @@
   "description": "Unofficial Fabric 1.21.11 port of Playing Cards & Chips by Calemi & OmbreMoon. Original mod: https://github.com/OmbreMoon/PlayingCards",
   "license": "LGPL-3.0-only",
   "environment": "*",
+  "accessWidener": "playingcards.accesswidener",
   "entrypoints": {
     "main": [
       "com.ombremoon.playingcards.PlayingCards"
