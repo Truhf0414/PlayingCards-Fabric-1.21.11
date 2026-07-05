@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "${mod_id}",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "Unofficial Fabric 1.21.11 port of Playing Cards & Chips by Calemi & OmbreMoon. Original mod: https://github.com/OmbreMoon/PlayingCards",
+  "license": "LGPL-3.0-only",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.ombremoon.playingcards.PlayingCards"
+    ],
+    "client": [
+      "com.ombremoon.playingcards.PlayingCardsClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "~${minecraft_version}"
+  }
+}

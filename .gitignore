@@ -1,0 +1,15 @@
+# 內部規劃文件，不進 repo（2026-07-05 拍板，理由見 _notes/conventions.md）
+_notes/
+
+# Gradle / Loom（Phase 1 build 環境就緒後生效）
+.gradle/
+build/
+*.iml
+.idea/
+out/
+
+# 遊戲 run 目錄（client/server 測試產物）
+run/
+
+# 內部工作流路由筆記（同 _notes/ 性質，不進 repo）
+CLAUDE.md
