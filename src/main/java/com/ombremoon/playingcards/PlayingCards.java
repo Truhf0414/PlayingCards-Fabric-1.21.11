@@ -7,6 +7,7 @@ import com.ombremoon.playingcards.init.ModEntityDataSerializers;
 import com.ombremoon.playingcards.init.ModEntityTypes;
 import com.ombremoon.playingcards.init.ModItems;
 import com.ombremoon.playingcards.init.ModRecipes;
+import com.ombremoon.playingcards.network.ModNetworking;
 import net.fabricmc.api.ModInitializer;
 import org.slf4j.Logger;
 
@@ -28,5 +29,9 @@ public class PlayingCards implements ModInitializer {
         ModItems.init();
         ModBlockEntityTypes.init();
         ModRecipes.init();
+
+        // C2S networking (interact_card / flipinv). Registered on the common
+        // entrypoint so the payload codec is present on both ends.
+        ModNetworking.registerC2S();
     }
 }

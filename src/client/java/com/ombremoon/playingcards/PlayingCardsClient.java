@@ -1,5 +1,6 @@
 package com.ombremoon.playingcards;
 
+import com.ombremoon.playingcards.client.CardInteractHandler;
 import com.ombremoon.playingcards.client.CardValueProperty;
 import com.ombremoon.playingcards.client.InvisibleEntityRenderer;
 import com.ombremoon.playingcards.init.ModEntityTypes;
@@ -25,5 +26,9 @@ public class PlayingCardsClient implements ClientModInitializer {
         EntityRendererRegistry.register(ModEntityTypes.POKER_CHIP, InvisibleEntityRenderer::new);
         EntityRendererRegistry.register(ModEntityTypes.DICE, InvisibleEntityRenderer::new);
         EntityRendererRegistry.register(ModEntityTypes.SEAT, InvisibleEntityRenderer::new);
+
+        // Left-click card flip (ClientPreAttackCallback). Sends the flipinv C2S
+        // packet registered in ModNetworking on the common entrypoint.
+        CardInteractHandler.register();
     }
 }
