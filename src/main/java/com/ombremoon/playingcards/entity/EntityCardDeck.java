@@ -114,14 +114,14 @@ public class EntityCardDeck extends EntityStacked {
   @Override
   protected void readAdditionalSaveData(ValueInput input) {
     super.readAdditionalSaveData(input);
-    this.entityData.set(ROTATION, input.getFloatOr("Rotation", 0.0F));
+    this.entityData.set(ROTATION, input.getFloatOr("CardRotation", 0.0F));
     this.entityData.set(SKIN_ID, input.getByteOr("SkinID", (byte)0));
   }
 
   @Override
   protected void addAdditionalSaveData(ValueOutput output) {
     super.addAdditionalSaveData(output);
-    output.putFloat("Rotation", (Float)this.entityData.get(ROTATION));
+    output.putFloat("CardRotation", (Float)this.entityData.get(ROTATION));
     output.putByte("SkinID", (Byte)this.entityData.get(SKIN_ID));
   }
 }

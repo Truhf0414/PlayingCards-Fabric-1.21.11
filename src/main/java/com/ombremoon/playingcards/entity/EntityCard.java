@@ -147,7 +147,7 @@ public class EntityCard extends EntityStacked {
   @Override
   protected void readAdditionalSaveData(ValueInput input) {
     super.readAdditionalSaveData(input);
-    this.entityData.set(ROTATION, input.getFloatOr("Rotation", 0.0F));
+    this.entityData.set(ROTATION, input.getFloatOr("CardRotation", 0.0F));
     this.entityData.set(SKIN_ID, input.getByteOr("SkinID", (byte)0));
     this.entityData.set(DECK_UUID, input.read("DeckID", UUIDUtil.CODEC));
     this.entityData.set(COVERED, input.getBooleanOr("Covered", false));
@@ -156,7 +156,7 @@ public class EntityCard extends EntityStacked {
   @Override
   protected void addAdditionalSaveData(ValueOutput output) {
     super.addAdditionalSaveData(output);
-    output.putFloat("Rotation", (Float)this.entityData.get(ROTATION));
+    output.putFloat("CardRotation", (Float)this.entityData.get(ROTATION));
     output.putByte("SkinID", (Byte)this.entityData.get(SKIN_ID));
     output.storeNullable("DeckID", UUIDUtil.CODEC, this.getDeckUUID());
     output.putBoolean("Covered", (Boolean)this.entityData.get(COVERED));
