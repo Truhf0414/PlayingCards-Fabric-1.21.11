@@ -8,8 +8,204 @@
         "model": { "type": "minecraft:model", "model": "playingcards:item/card_ace_spades" }
       },
       {
+        "threshold": 1,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_ace_clubs" }
+      },
+      {
+        "threshold": 2,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_ace_diamonds" }
+      },
+      {
+        "threshold": 3,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_ace_hearts" }
+      },
+      {
+        "threshold": 4,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_2_spades" }
+      },
+      {
+        "threshold": 5,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_2_clubs" }
+      },
+      {
+        "threshold": 6,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_2_diamonds" }
+      },
+      {
+        "threshold": 7,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_2_hearts" }
+      },
+      {
+        "threshold": 8,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_3_spades" }
+      },
+      {
+        "threshold": 9,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_3_clubs" }
+      },
+      {
+        "threshold": 10,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_3_diamonds" }
+      },
+      {
+        "threshold": 11,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_3_hearts" }
+      },
+      {
+        "threshold": 12,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_4_spades" }
+      },
+      {
+        "threshold": 13,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_4_clubs" }
+      },
+      {
+        "threshold": 14,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_4_diamonds" }
+      },
+      {
+        "threshold": 15,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_4_hearts" }
+      },
+      {
+        "threshold": 16,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_5_spades" }
+      },
+      {
         "threshold": 17,
         "model": { "type": "minecraft:model", "model": "playingcards:item/card_5_clubs" }
+      },
+      {
+        "threshold": 18,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_5_diamonds" }
+      },
+      {
+        "threshold": 19,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_5_hearts" }
+      },
+      {
+        "threshold": 20,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_6_spades" }
+      },
+      {
+        "threshold": 21,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_6_clubs" }
+      },
+      {
+        "threshold": 22,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_6_diamonds" }
+      },
+      {
+        "threshold": 23,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_6_hearts" }
+      },
+      {
+        "threshold": 24,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_7_spades" }
+      },
+      {
+        "threshold": 25,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_7_clubs" }
+      },
+      {
+        "threshold": 26,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_7_diamonds" }
+      },
+      {
+        "threshold": 27,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_7_hearts" }
+      },
+      {
+        "threshold": 28,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_8_spades" }
+      },
+      {
+        "threshold": 29,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_8_clubs" }
+      },
+      {
+        "threshold": 30,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_8_diamonds" }
+      },
+      {
+        "threshold": 31,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_8_hearts" }
+      },
+      {
+        "threshold": 32,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_9_spades" }
+      },
+      {
+        "threshold": 33,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_9_clubs" }
+      },
+      {
+        "threshold": 34,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_9_diamonds" }
+      },
+      {
+        "threshold": 35,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_9_hearts" }
+      },
+      {
+        "threshold": 36,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_10_spades" }
+      },
+      {
+        "threshold": 37,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_10_clubs" }
+      },
+      {
+        "threshold": 38,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_10_diamonds" }
+      },
+      {
+        "threshold": 39,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_10_hearts" }
+      },
+      {
+        "threshold": 40,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_jack_spades" }
+      },
+      {
+        "threshold": 41,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_jack_clubs" }
+      },
+      {
+        "threshold": 42,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_jack_diamonds" }
+      },
+      {
+        "threshold": 43,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_jack_hearts" }
+      },
+      {
+        "threshold": 44,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_queen_spades" }
+      },
+      {
+        "threshold": 45,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_queen_clubs" }
+      },
+      {
+        "threshold": 46,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_queen_diamonds" }
+      },
+      {
+        "threshold": 47,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_queen_hearts" }
+      },
+      {
+        "threshold": 48,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_king_spades" }
+      },
+      {
+        "threshold": 49,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_king_clubs" }
+      },
+      {
+        "threshold": 50,
+        "model": { "type": "minecraft:model", "model": "playingcards:item/card_king_diamonds" }
       },
       {
         "threshold": 51,

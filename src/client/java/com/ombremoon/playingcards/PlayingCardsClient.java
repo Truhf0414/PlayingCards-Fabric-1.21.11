@@ -1,6 +1,7 @@
 package com.ombremoon.playingcards;
 
 import com.ombremoon.playingcards.client.CardInteractHandler;
+import com.ombremoon.playingcards.client.CardSkinProperty;
 import com.ombremoon.playingcards.client.CardValueProperty;
 import com.ombremoon.playingcards.client.InvisibleEntityRenderer;
 import com.ombremoon.playingcards.init.ModEntityTypes;
@@ -17,6 +18,9 @@ public class PlayingCardsClient implements ClientModInitializer {
         RangeSelectItemModelProperties.ID_MAPPER.put(
                 Identifier.fromNamespaceAndPath(PlayingCards.MODID, "value"),
                 CardValueProperty.MAP_CODEC);
+        RangeSelectItemModelProperties.ID_MAPPER.put(
+                Identifier.fromNamespaceAndPath(PlayingCards.MODID, "skin_id"),
+                CardSkinProperty.MAP_CODEC);
 
         // All 5 entity types need a non-null renderer or EntityRenderDispatcher.shouldRender
         // NPEs when they enter view (R4 verdict, api-changes phase-2). Minimal no-op
