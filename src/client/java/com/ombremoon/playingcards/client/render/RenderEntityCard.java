@@ -1,7 +1,6 @@
 package com.ombremoon.playingcards.client.render;
 
 import com.mojang.blaze3d.vertex.PoseStack;
-import com.mojang.math.Axis;
 import com.ombremoon.playingcards.entity.EntityCard;
 import com.ombremoon.playingcards.init.ModDataComponents;
 import com.ombremoon.playingcards.init.ModItems;
@@ -10,7 +9,6 @@ import net.minecraft.client.renderer.entity.EntityRenderer;
 import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.item.ItemModelResolver;
 import net.minecraft.client.renderer.state.CameraRenderState;
-import net.minecraft.client.renderer.texture.OverlayTexture;
 import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
 
@@ -60,19 +58,7 @@ public class RenderEntityCard extends EntityRenderer<EntityCard, CardRenderState
 
     @Override
     public void submit(CardRenderState state, PoseStack poseStack, SubmitNodeCollector collector, CameraRenderState cameraState) {
-        if (!state.item.isEmpty()) {
-            poseStack.pushPose();
-            // Upstream pose transform, copied verbatim (version-independent math).
-            poseStack.mulPose(Axis.YP.rotationDegrees(-state.rotation + 180.0F));
-            poseStack.scale(1.5F, 1.5F, 1.5F);
-            for (int i = 0; i < state.count; i++) {
-                poseStack.pushPose();
-                poseStack.translate(0.0, i * 0.003, 0.0);
-                state.item.submit(poseStack, collector, state.lightCoords, OverlayTexture.NO_OVERLAY, state.outlineColor);
-                poseStack.popPose();
-            }
-            poseStack.popPose();
-        }
+        CardRenderHelper.submitFlatStack(state.item, state.rotation, state.count, poseStack, collector, state.lightCoords, state.outlineColor);
         // super last (mirrors vanilla ItemEntityRenderer): renders leash/name-label
         // after the entity's own geometry.
         super.submit(state, poseStack, collector, cameraState);
