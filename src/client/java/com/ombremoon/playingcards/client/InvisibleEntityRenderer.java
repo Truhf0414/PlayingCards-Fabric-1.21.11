@@ -10,8 +10,9 @@ import net.minecraft.world.entity.Entity;
 // EntityRenderDispatcher.shouldRender the moment the entity enters view — so every
 // summonable entity needs a non-null renderer. This draws nothing: createRenderState
 // returns the base state and render() is left as the no-op default.
-// EntitySeat's is terminal (invisible by design); the other 4 are the Phase-4
-// hand-off to real renderers (recorded in hook-map).
+// As of Phase 4b this is used only for DICE and SEAT — both terminal invisible by
+// upstream design (RenderEntityDice.render is empty; Seat has no geometry).
+// CARD / CARD_DECK / POKER_CHIP now have real renderers (client/render/).
 public class InvisibleEntityRenderer<T extends Entity> extends EntityRenderer<T, EntityRenderState> {
     public InvisibleEntityRenderer(EntityRendererProvider.Context context) {
         super(context);
