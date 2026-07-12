@@ -4,6 +4,7 @@ import com.ombremoon.playingcards.client.CardInteractHandler;
 import com.ombremoon.playingcards.client.CardSkinProperty;
 import com.ombremoon.playingcards.client.CardValueProperty;
 import com.ombremoon.playingcards.client.InvisibleEntityRenderer;
+import com.ombremoon.playingcards.client.render.RenderEntityCard;
 import com.ombremoon.playingcards.init.ModEntityTypes;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
@@ -25,7 +26,9 @@ public class PlayingCardsClient implements ClientModInitializer {
         // All 5 entity types need a non-null renderer or EntityRenderDispatcher.shouldRender
         // NPEs when they enter view (R4 verdict, api-changes phase-2). Minimal no-op
         // renderers for now; SEAT is terminal, the other 4 get real renderers in Phase 4.
-        EntityRendererRegistry.register(ModEntityTypes.CARD, InvisibleEntityRenderer::new);
+        // Phase 4b batch A (tracer): CARD gets its real renderer; the rest stay
+        // invisible until batches B (CARD_DECK) and C (POKER_CHIP). DICE/SEAT terminal.
+        EntityRendererRegistry.register(ModEntityTypes.CARD, RenderEntityCard::new);
         EntityRendererRegistry.register(ModEntityTypes.CARD_DECK, InvisibleEntityRenderer::new);
         EntityRendererRegistry.register(ModEntityTypes.POKER_CHIP, InvisibleEntityRenderer::new);
         EntityRendererRegistry.register(ModEntityTypes.DICE, InvisibleEntityRenderer::new);
