@@ -49,8 +49,8 @@ public class ModItems {
         BAR_STOOL = Registry.register(BuiltInRegistries.BLOCK, barStoolKey,
                 new BlockBarStool(BlockBehaviour.Properties.of().setId(barStoolKey)));
 
-        POKER_TABLE_ITEM = registerItem("poker_table", key -> new BlockItemBase(POKER_TABLE, new Item.Properties().setId(key)));
-        BAR_STOOL_ITEM = registerItem("bar_stool", key -> new BlockItemBase(BAR_STOOL, new Item.Properties().setId(key)));
+        POKER_TABLE_ITEM = registerItem("poker_table", key -> new BlockItemBase(POKER_TABLE, new Item.Properties().setId(key).useBlockDescriptionPrefix()));
+        BAR_STOOL_ITEM = registerItem("bar_stool", key -> new BlockItemBase(BAR_STOOL, new Item.Properties().setId(key).useBlockDescriptionPrefix()));
 
         CARD_DECK = registerItem("card_deck", key -> new ItemCardDeck(new Item.Properties().setId(key)));
         CARD_COVERED = registerItem("card_covered", key -> new ItemCardCovered(new Item.Properties().setId(key)));
