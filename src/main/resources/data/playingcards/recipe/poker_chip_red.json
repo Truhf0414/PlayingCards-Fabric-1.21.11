@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:iron_ingot",
+    "#c:dyes/red"
+  ],
+  "result": {
+    "id": "playingcards:poker_chip_red",
+    "count": 16
+  }
+}

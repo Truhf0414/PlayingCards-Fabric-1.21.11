@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "P ",
+    "PW",
+    " S"
+  ],
+  "key": {
+    "S": "minecraft:stick",
+    "P": "#minecraft:planks",
+    "W": "minecraft:black_wool"
+  },
+  "result": {
+    "id": "playingcards:bar_stool",
+    "count": 4
+  }
+}

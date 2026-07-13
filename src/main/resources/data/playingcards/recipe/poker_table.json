@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "W",
+    "P"
+  ],
+  "key": {
+    "P": "#minecraft:planks",
+    "W": "minecraft:green_carpet"
+  },
+  "result": {
+    "id": "playingcards:poker_table",
+    "count": 4
+  }
+}
